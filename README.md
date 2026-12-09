@@ -111,6 +111,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0041-first-missing-positive](https://github.com/1511Darshan/leetcode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/1511Darshan/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/1511Darshan/leetcode/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/1511Darshan/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/1511Darshan/leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/1511Darshan/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/1511Darshan/leetcode/tree/master/0075-sort-colors) |
@@ -585,6 +586,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/1511Darshan/leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/1511Darshan/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/1511Darshan/leetcode/tree/master/0135-candy) |
 | [0334-increasing-triplet-subsequence](https://github.com/1511Darshan/leetcode/tree/master/0334-increasing-triplet-subsequence) |
@@ -937,6 +939,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0005-longest-palindromic-substring](https://github.com/1511Darshan/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/1511Darshan/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/1511Darshan/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/1511Darshan/leetcode/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/1511Darshan/leetcode/tree/master/0085-maximal-rectangle) |
 | [0120-triangle](https://github.com/1511Darshan/leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/1511Darshan/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
