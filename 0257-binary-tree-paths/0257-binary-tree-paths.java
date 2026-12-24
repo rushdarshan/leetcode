@@ -16,10 +16,10 @@
 class Solution {
     public List<String> binaryTreePaths(TreeNode root) {
         List<String> res = new ArrayList<>();
-        dfs(root, "", res);
+        dfs(root,"",res);
         return res;
     }
-    private void dfs(TreeNode node, String path, List<String> res){
+    private void dfs(TreeNode node, String path, List<String>res){
         if(node == null){
             return;
         }
