@@ -441,6 +441,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0125-valid-palindrome](https://github.com/1511Darshan/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/1511Darshan/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/1511Darshan/leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/1511Darshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/1511Darshan/leetcode/tree/master/0344-reverse-string) |
 | [0474-ones-and-zeroes](https://github.com/1511Darshan/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0657-robot-return-to-origin](https://github.com/1511Darshan/leetcode/tree/master/0657-robot-return-to-origin) |
@@ -536,6 +537,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | ------- |
 | [0022-generate-parentheses](https://github.com/1511Darshan/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/1511Darshan/leetcode/tree/master/0037-sudoku-solver) |
+| [0257-binary-tree-paths](https://github.com/1511Darshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0756-pyramid-transition-matrix](https://github.com/1511Darshan/leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/1511Darshan/leetcode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1980-find-unique-binary-string](https://github.com/1511Darshan/leetcode/tree/master/1980-find-unique-binary-string) |
@@ -870,6 +872,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0110-balanced-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/1511Darshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/1511Darshan/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/1511Darshan/leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -889,6 +892,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0110-balanced-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/1511Darshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/1511Darshan/leetcode/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/1511Darshan/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -939,6 +943,7 @@ I update this repo regularly as I solve new problems and revise older ones.
 | [0110-balanced-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/1511Darshan/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/1511Darshan/leetcode/tree/master/0257-binary-tree-paths) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/1511Darshan/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/1511Darshan/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/1511Darshan/leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
